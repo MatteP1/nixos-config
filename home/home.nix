@@ -38,6 +38,7 @@
       slack
       snitch
       osu-lazer-bin
+      zathura
     ]
   );
 
