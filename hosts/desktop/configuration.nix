@@ -23,13 +23,6 @@
     };
   };
 
-  services.sunshine = {
-    enable = true;
-    autoStart = true;
-    capSysAdmin = true; # needed for Wayland
-    openFirewall = true;
-  };
-
   environment.shellAliases = {
     backup-immich = ''
       sudo rsync -avz --progress root@ideapad:/var/lib/immich/profile /mnt/photos/immich/ &&

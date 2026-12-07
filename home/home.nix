@@ -23,7 +23,6 @@
     ./yazi.nix
     ./fcitx5.nix
     ./darwin.nix
-    ./vscode.nix
     # ./rocq.nix
     ./firefox.nix
   ];

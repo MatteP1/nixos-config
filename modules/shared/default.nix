@@ -9,6 +9,8 @@
 
   programs.fish.enable = true;
 
+  users.defaultUserShell = pkgs.fish;
+
   fonts.packages = with pkgs; [
     noto-fonts
     noto-fonts-cjk-sans
